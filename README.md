@@ -1,8 +1,10 @@
 # 日本一のやさいのまち　鉾田市タイピング探検
 
+> このゲームは https://heino-naka.github.io/ibaraki-typing-map/hokota/ に移りました。ゲームの正本は、リポジトリ `ibaraki-typing-map` の `hokota/` にあります。ここには、旧URLからの転送ページだけを残しています。
+
 鉾田市のことば（町域・学校・海・やさい・メロン・歴史など）をローマ字で打ちながら、「ふるさとカード」を集める、無料のタイピングゲームです。パソコン・Chromebook向け。登録不要で、記録は使っている端末の中だけに保存されます。
 
-- 遊ぶ：https://heino-naka.github.io/hokota-typing/
+- 遊ぶ：https://heino-naka.github.io/ibaraki-typing-map/hokota/
 - つくった人：へいなか（https://heino-naka.github.io/）
 - いばらきタイピング探検MAP：https://heino-naka.github.io/ibaraki-typing-map/
 
